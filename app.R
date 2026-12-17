@@ -7,6 +7,10 @@
  
 ##########################################################
 
+rm(list = ls())
+gc()
+
+
 # Get packages
 source(file.path("setup.R"), local = TRUE)$value 
 # Get functions

@@ -213,7 +213,7 @@ output$top_table <- DT::renderDataTable({
     relocate(`Financial Quarter`) 
 
   #take 20 rows
-  top_table <- top_table[0:20,] 
+  #top_table <- top_table[0:20,] 
   
   #write out micrograms
   top_table$`Product Name` <- sapply(top_table$`Product Name`,
