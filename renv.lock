@@ -1,6 +1,6 @@
 {
   "R": {
-    "Version": "4.5.3",
+    "Version": "4.6.1",
     "Repositories": [
       {
         "Name": "CRAN",
@@ -3123,7 +3123,7 @@
     "phsstyles": {
       "Package": "phsstyles",
       "Version": "0.2.2",
-      "Source": "Repository",
+      "Source": "GitHub",
       "Title": "Standard Graphic Styles for use in Public Health Scotland",
       "Authors@R": "c( person(\"Tina\", \"Fu\", , \"Yuyan.Fu2@phs.scot\", role = c(\"aut\", \"cre\")), person(\"Bob\", \"Taylor\", , \"bob.taylor2@phs.scot\", role = \"aut\"), person(\"Jason\", \"McGlasson\", , \"Jason.Mcglasson2@phs.scot\", role = \"aut\") )",
       "Description": "Bespoke functions for creating graphics and visualisations in Public Health Scotland.",
@@ -3141,17 +3141,18 @@
       "Suggests": [
         "testthat (>= 3.0.0)"
       ],
-      "Config/roxygen2/version": "8.0.0",
+      "Config/roxygen2/version": "8.1.1",
       "Config/testthat/edition": "3",
       "Encoding": "UTF-8",
       "Roxygen": "list(markdown = TRUE)",
-      "Repository": "RSPM",
-      "Date": "2026-07-06",
-      "NeedsCompilation": "no",
       "Author": "Tina Fu [aut, cre], Bob Taylor [aut], Jason McGlasson [aut]",
       "Maintainer": "Tina Fu <Yuyan.Fu2@phs.scot>",
-      "RemoteType": "repository",
-      "RemoteSha": "6303e06f0815ace32913654afd3ec337f6a37181"
+      "RemoteType": "github",
+      "RemoteHost": "api.github.com",
+      "RemoteUsername": "Public-Health-Scotland",
+      "RemoteRepo": "phsstyles",
+      "RemoteRef": "master",
+      "RemoteSha": "78d74a88fa97bcb02509b3ad2e6390153c4a16a4"
     },
     "pillar": {
       "Package": "pillar",
@@ -4011,7 +4012,7 @@
     },
     "rsconnect": {
       "Package": "rsconnect",
-      "Version": "1.12.0",
+      "Version": "1.12.1",
       "Source": "Repository",
       "Type": "Package",
       "Title": "Deploy Docs, Apps, and APIs to 'Posit Connect', 'shinyapps.io', and 'RPubs'",
